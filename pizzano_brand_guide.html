@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pizzano Brand Guide</title>
+  <style>
+    :root {
+      --bg: #111111;
+      --panel: #181818;
+      --panel-2: #1f1f1f;
+      --text: #f5f1e8;
+      --muted: #c8c1b4;
+      --accent: #d85a2a;
+      --accent-2: #f2b15b;
+      --line: #2c2c2c;
+      --ok: #d7f0d1;
+      --shadow: 0 10px 30px rgba(0,0,0,.24);
+      --radius: 20px;
+      --max: 1180px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background:
+        radial-gradient(circle at top right, rgba(216,90,42,.14), transparent 30%),
+        radial-gradient(circle at top left, rgba(242,177,91,.10), transparent 26%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+    }
+
+    .wrap {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 28px;
+    }
+
+    .hero {
+      padding: 44px 0 28px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 12px;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--accent-2);
+      margin-bottom: 14px;
+    }
+
+    h1, h2, h3 {
+      margin: 0 0 12px;
+      line-height: 1.15;
+    }
+
+    h1 {
+      font-size: clamp(34px, 6vw, 64px);
+      max-width: 900px;
+    }
+
+    h2 {
+      font-size: clamp(26px, 3.2vw, 38px);
+      margin-top: 44px;
+    }
+
+    h3 {
+      font-size: 20px;
+      color: var(--accent-2);
+    }
+
+    p, li { color: var(--muted); }
+
+    .lead {
+      max-width: 860px;
+      font-size: 18px;
+      color: var(--text);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 18px;
+      margin-top: 24px;
+    }
+
+    .card {
+      grid-column: span 12;
+      background: linear-gradient(180deg, rgba(255,255,255,.02), rgba(255,255,255,.01));
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 22px;
+      box-shadow: var(--shadow);
+    }
+
+    .card.half { grid-column: span 6; }
+    .card.third { grid-column: span 4; }
+
+    .pill {
+      display: inline-block;
+      padding: 7px 12px;
+      border-radius: 999px;
+      background: rgba(216,90,42,.12);
+      color: var(--text);
+      border: 1px solid rgba(216,90,42,.28);
+      margin: 6px 8px 0 0;
+      font-size: 14px;
+    }
+
+    .sample {
+      background: var(--panel-2);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 16px;
+      margin-top: 12px;
+    }
+
+    .sample strong {
+      color: var(--text);
+      display: block;
+      margin-bottom: 8px;
+    }
+
+    .kpi {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 10px;
+    }
+
+    .kpi div {
+      background: rgba(242,177,91,.08);
+      border: 1px solid rgba(242,177,91,.18);
+      color: var(--text);
+      padding: 10px 14px;
+      border-radius: 14px;
+      font-size: 14px;
+    }
+
+    ul {
+      margin: 10px 0 0;
+      padding-left: 18px;
+    }
+
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      color: var(--ok);
+      font-size: 14px;
+    }
+
+    footer {
+      border-top: 1px solid var(--line);
+      margin-top: 44px;
+      padding: 24px 0 18px;
+      color: #978f82;
+      font-size: 14px;
+    }
+
+    @media (max-width: 900px) {
+      .card.half, .card.third { grid-column: span 12; }
+      .wrap { padding: 18px; }
+      .hero { padding-top: 28px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero">
+      <div class="eyebrow">Pizzano Brand Guide · 1 page</div>
+      <h1>Pizzano Crusto — бренд, который продаёт вкусные встречи, а не просто печь</h1>
+      <p class="lead">
+        Pizzano — газовые печи для террасы и дачи, летней кухни и уличной гастро-зоны.
+        Созданы для пицца-вечеринок, гастро-вечеров и вкуса уровня хорошей пиццерии.
+      </p>
+      <div class="kpi">
+        <div>Тон: тёплый, стильный, гастрономичный</div>
+        <div>Обещание: вкус уровня хорошей пиццерии</div>
+        <div>Среда: терраса, дача, летняя кухня</div>
+        <div>Эмоция: там, где собираются свои</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>1. Как должен звучать бренд</h2>
+      <div class="grid">
+        <div class="card half">
+          <h3>Основная формула</h3>
+          <div class="sample">
+            <strong>Pizzano — газовые печи для террасы, дачи, летней кухни и уличной гастро-зоны.</strong>
+            <span>Для пицца-вечеринок, гастро-вечеров и встреч, которые хочется повторять.</span>
+          </div>
+          <p>Бренд должен звучать вкусно, тепло, уверенно и без сухого технического языка.</p>
+        </div>
+        <div class="card half">
+          <h3>Что писать чаще всего</h3>
+          <span class="pill">для террасы и дачи</span>
+          <span class="pill">для летней кухни</span>
+          <span class="pill">для уличной гастро-зоны</span>
+          <span class="pill">для пицца-вечеринок</span>
+          <span class="pill">для гастро-вечеров</span>
+          <span class="pill">там, где собираются свои</span>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>2. Как писать названия моделей и наборов</h2>
+      <div class="grid">
+        <div class="card half">
+          <h3>Модель</h3>
+          <div class="sample">
+            <strong>Pizzano Crusto</strong>
+            <span>Полное написание в официальных материалах: Pizzano Ovens Crusto</span>
+          </div>
+          <p>В публичной коммуникации лучше продвигать одну флагманскую модель, а не распылять внимание на линейку.</p>
+        </div>
+        <div class="card half">
+          <h3>Наборы</h3>
+          <div class="sample">
+            <strong>Pizzano Crusto — набор «Гостеприимный вечер»</strong>
+            <strong>Pizzano Crusto — набор «Выходные с друзьями»</strong>
+            <strong>Pizzano Crusto — набор «Гастро-формат»</strong>
+          </div>
+          <p>Для единообразия везде используем слово <b>«набор»</b>, а не смешиваем его с «комплектом».</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>3. Заголовки и подзаголовки</h2>
+      <div class="grid">
+        <div class="card third">
+          <h3>Главный заголовок</h3>
+          <div class="sample">
+            <strong>Пицца уровня хорошей пиццерии — на вашей террасе</strong>
+          </div>
+        </div>
+        <div class="card third">
+          <h3>Подзаголовок</h3>
+          <div class="sample">
+            <strong>Pizzano Crusto</strong>
+            <span>Газовая печь для террасы, дачи, летней кухни и уличной гастро-зоны.</span>
+          </div>
+        </div>
+        <div class="card third">
+          <h3>Эмоциональный тезис</h3>
+          <div class="sample">
+            <strong>Там, где собираются свои</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid">
+        <div class="card half">
+          <h3>Варианты заголовков для лендинга</h3>
+          <ul>
+            <li>Жар, корочка, атмосфера</li>
+            <li>Создано для пицца-вечеринок и гастро-вечеров</li>
+            <li>Настоящая пицца для дачи, террасы и летней кухни</li>
+            <li>Хорошая пицца собирает друзей</li>
+          </ul>
+        </div>
+        <div class="card half">
+          <h3>Варианты подзаголовков</h3>
+          <ul>
+            <li>Газовый жар для яркой корочки и вкуса уровня хорошей пиццерии</li>
+            <li>Для вкусных вечеров на открытом воздухе</li>
+            <li>Для тех, кто любит собирать друзей вокруг по-настоящему вкусной пиццы</li>
+            <li>Для террасы и дачи, летней кухни и уличной гастро-зоны</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>4. Как должна выглядеть карточка товара</h2>
+      <div class="grid">
+        <div class="card half">
+          <h3>Шаблон карточки</h3>
+          <div class="sample">
+            <strong>Pizzano Crusto</strong>
+            <span>Газовая печь для террасы, дачи, летней кухни и уличной гастро-зоны.</span>
+            <br /><br />
+            <span><b>Подходит для:</b> пицца-вечеринок, гастро-вечеров и встреч с друзьями на открытом воздухе.</span>
+            <br /><br />
+            <span><b>Важно:</b> печь поставляется без газового баллона — вы выбираете удобный формат подключения под свой сценарий использования.</span>
+          </div>
+        </div>
+        <div class="card half">
+          <h3>Что должно быть в первых экранах</h3>
+          <ul>
+            <li>Пицца уровня хорошей пиццерии</li>
+            <li>Для террасы, дачи и летней кухни</li>
+            <li>Для пицца-вечеринок и гастро-вечеров</li>
+            <li>Высокий жар для яркой корочки</li>
+            <li>Печь поставляется без газового баллона</li>
+            <li>Понятный первый запуск и поддержка</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>5. Как описывать наборы</h2>
+      <div class="grid">
+        <div class="card third">
+          <h3>Набор «Гостеприимный вечер»</h3>
+          <div class="sample">
+            <strong>Pizzano Crusto — набор «Гостеприимный вечер»</strong>
+            <span>Для тех, кто любит собирать друзей на террасе, даче и в летней кухне.</span>
+          </div>
+          <p><b>Состав:</b> печь, лопата для пиццы, ИК-термометр для камня, чехол для хранения и перевозки.</p>
+        </div>
+        <div class="card third">
+          <h3>Набор «Выходные с друзьями»</h3>
+          <div class="sample">
+            <strong>Pizzano Crusto — набор «Выходные с друзьями»</strong>
+            <span>Для долгих вкусных вечеров на даче и в загородном доме.</span>
+          </div>
+          <p><b>Состав:</b> печь, лопата для пиццы, поворотная лопатка, ИК-термометр для камня, контейнеры для теста, доска для подачи.</p>
+        </div>
+        <div class="card third">
+          <h3>Набор «Гастро-формат»</h3>
+          <div class="sample">
+            <strong>Pizzano Crusto — набор «Гастро-формат»</strong>
+            <span>Для летней кухни, уличной гастро-зоны и небольших гастро-проектов.</span>
+          </div>
+          <p><b>Состав:</b> печь, две лопаты для пиццы, поворотная лопатка, ИК-термометр для камня, станция топпингов, чек-лист запуска.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>6. Как писать аксессуары</h2>
+      <div class="grid">
+        <div class="card half">
+          <h3>Правильные названия</h3>
+          <ul>
+            <li>лопата для пиццы</li>
+            <li>поворотная лопатка</li>
+            <li>ИК-термометр для камня</li>
+            <li>чехол для хранения и перевозки</li>
+            <li>термостойкие перчатки</li>
+            <li>щётка для чистки печи</li>
+            <li>контейнеры для теста</li>
+            <li>станция топпингов</li>
+            <li>доска для подачи</li>
+            <li>нож для пиццы</li>
+          </ul>
+        </div>
+        <div class="card half">
+          <h3>Как описывать пользу</h3>
+          <ul>
+            <li>лопата для уверенной посадки пиццы</li>
+            <li>поворотная лопатка для ровной выпечки</li>
+            <li>ИК-термометр для правильной температуры камня</li>
+            <li>чехол для удобного хранения и перевозки</li>
+            <li>контейнеры для теста для стабильного результата</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>7. Тексты для Instagram</h2>
+      <div class="grid">
+        <div class="card half">
+          <h3>Подпись к Reels</h3>
+          <div class="sample">
+            <strong>Pizzano Crusto</strong>
+            <span>Для террасы, дачи и летней кухни. Для вечеров, когда хочется собрать своих и сделать пиццу по-настоящему вкусной.</span>
+          </div>
+        </div>
+        <div class="card half">
+          <h3>Короткий рекламный текст</h3>
+          <div class="sample">
+            <strong>Пицца-вечеринка начинается здесь.</strong>
+            <span>Pizzano Crusto создан для террасы, дачи, летней кухни и уличной гастро-зоны. Высокий жар, яркая корочка и атмосфера хорошей пиццерии — там, где собираются свои.</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <h3>Формула постов</h3>
+          <p><span class="mono">Кадр вкуса → атмосфера → сценарий → мягкий оффер</span></p>
+          <div class="sample">
+            <strong>Пример:</strong>
+            <span>Терраса, тёплый вечер, друзья и пицца с яркой корочкой. Pizzano Crusto создан для пицца-вечеринок, гастро-вечеров и вкуса уровня хорошей пиццерии. Выбирайте свой набор и собирайте своих за одним столом.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>8. Тексты для лендинга</h2>
+      <div class="grid">
+        <div class="card half">
+          <h3>Первый экран</h3>
+          <div class="sample">
+            <strong>Пицца уровня хорошей пиццерии — на вашей террасе</strong>
+            <span>Pizzano Crusto — газовая печь для террасы, дачи, летней кухни и уличной гастро-зоны. Создана для пицца-вечеринок, гастро-вечеров и встреч, которые хочется повторять.</span>
+          </div>
+        </div>
+        <div class="card half">
+          <h3>Блок с оффером</h3>
+          <div class="sample">
+            <strong>Выберите формат, который подходит именно вам</strong>
+            <span>«Гостеприимный вечер» — для уютных встреч. «Выходные с друзьями» — для больших пицца-вечеринок. «Гастро-формат» — для летней кухни и уличной гастро-зоны.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>9. Что не писать</h2>
+      <div class="grid">
+        <div class="card">
+          <span class="pill">не писать: аутдор</span>
+          <span class="pill">не писать: бандл</span>
+          <span class="pill">не писать: экспириенс</span>
+          <span class="pill">не писать: стартер кит</span>
+          <span class="pill">не писать: для дома как главный месседж</span>
+          <span class="pill">не писать: агрегат / аппарат / оборудование</span>
+          <p>Вместо этого использовать простой, тёплый и гастрономичный язык: терраса, дача, летняя кухня, уличная гастро-зона, пицца-вечеринка, гастро-вечер, вкус, жар, корочка, друзья, встреча.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      Pizzano Brand Guide · HTML version for GitHub Pages · Готово к публикации и дальнейшей адаптации.
+    </footer>
+  </div>
+</body>
+</html>
